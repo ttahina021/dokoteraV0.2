@@ -1,0 +1,17 @@
+{
+  "name": "dokotera",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Plateforme de prise de rendez-vous médical multi-établissement — Madagascar",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:mobile-patient": "npm run start --workspace=apps/mobile-patient",
+    "dev:mobile-medecin": "npm run start --workspace=apps/mobile-medecin",
+    "build": "npm run build --workspaces --if-present"
+  }
+}

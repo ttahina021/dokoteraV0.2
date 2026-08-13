@@ -1,0 +1,15 @@
+{
+  "name": "@dokotera/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Types de domaine partagés entre l'API, le web et les apps mobiles Dokotera",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
